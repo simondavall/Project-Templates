@@ -2,7 +2,7 @@
 
 internal static partial class Program {
   private const string Title = "\n## Day 0: Replace with days title ##";
-  private const string AdventOfCode = "https://adventofcode.com/2019/day/0";
+  private const string AdventOfCode = "https://adventofcode.com/2015/day/0";
   private const long ExpectedPartOne = 0;
   private const long ExpectedPartTwo = 0;
 

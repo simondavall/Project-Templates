@@ -1,6 +1,6 @@
-# Advent of Code 2019 #
-## Day 1: The Tyranny of the Rocket Equation ##
-https://adventofcode.com/2019/day/1
+# Advent of Code 2015 #
+## Day 0: Change the title ##
+https://adventofcode.com/2015/day/1
 
 Part 1\
 Result: 0\

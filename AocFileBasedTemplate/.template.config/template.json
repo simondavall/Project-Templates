@@ -1,0 +1,14 @@
+{
+    "author": "Simon Da Vall",
+    "name": "Aoc File Based Application",
+    "description": "A file based setup for Advent Of Code solutions.",
+    "classifications": ["Common","Console"],
+    "identity": "Aoc.FileBasedApp.1.0",
+    "shortName": "aoc-file-based",
+    "tags": {
+        "language": "C#",
+        "type": "project"
+    },
+    "sourceName": "MyProject",
+    "preferNameDirectory": true
+}
